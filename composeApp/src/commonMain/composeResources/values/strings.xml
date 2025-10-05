@@ -1,0 +1,10 @@
+<resources>
+    <string name="user_list_title">Users</string>
+    <string name="refresh_icon">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="user_details_title">User Details</string>
+    <string name="back_icon">Back</string>
+    <string name="user_avatar">User Avatar</string>
+</resources>
+
+

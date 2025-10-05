@@ -1,0 +1,34 @@
+CREATE TABLE UserEntity (
+    id INTEGER NOT NULL PRIMARY KEY,
+    name TEXT NOT NULL,
+    username TEXT NOT NULL,
+    email TEXT NOT NULL,
+    phone TEXT NOT NULL,
+    website TEXT NOT NULL,
+    address_street TEXT NOT NULL,
+    address_suite TEXT NOT NULL,
+    address_city TEXT NOT NULL,
+    address_zipcode TEXT NOT NULL,
+    address_geo_lat TEXT NOT NULL,
+    address_geo_lng TEXT NOT NULL,
+    company_name TEXT NOT NULL,
+    company_catchPhrase TEXT NOT NULL,
+    company_bs TEXT NOT NULL,
+    last_updated INTEGER NOT NULL DEFAULT 0
+);
+
+insertUser:
+INSERT OR REPLACE INTO UserEntity (
+    id, name, username, email, phone, website,
+    address_street, address_suite, address_city, address_zipcode, address_geo_lat, address_geo_lng,
+    company_name, company_catchPhrase, company_bs, last_updated
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+selectAllUsers:
+SELECT * FROM UserEntity;
+
+selectUserById:
+SELECT * FROM UserEntity WHERE id = ?;
+
+deleteAllUsers:
+DELETE FROM UserEntity;
